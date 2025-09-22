@@ -4,9 +4,9 @@ Date: 2025/09/17
 Description: Reads an input integer grade and outputs a comment on it
 """
 
-grade_string = input("Enter your grade- ")
-if grade_string.isnumeric():
-    grade = int(grade_string)
+grade = input("Enter your grade- ")
+if grade.isnumeric():
+    grade = int(grade)
 
     if grade < 60:
         print("You... failed. :(")
@@ -15,11 +15,12 @@ if grade_string.isnumeric():
     else:
         frac = grade % 10
         suffix = ""
+        letter = ""
 
         if(frac <= 3): suffix = "-"
         if(frac >= 7): suffix = "+"
 
-        elif grade < 70: letter = "D"
+        if grade < 70: letter = "D"
         elif grade < 80: letter = "C"
         elif grade < 90: letter = "B"
         else: letter = "A"
